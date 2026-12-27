@@ -1,7 +1,30 @@
-Unless otherwise specified, the terms of use detailed in this section apply generally when using this Website.
+# ZeuS Privacy Policy
 
-Single or additional conditions of use or access may apply in specific scenarios and in such cases are additionally indicated within this document.
+Last updated: December 27, 2026
 
-By using this Website, Users confirm to meet the following requirements:
+## Data we store
+- **Server settings:** server ID, prefix, request channel and panel message IDs, 24/7 channels, role settings, premium role and whether the scam link filter is on.
+- **User settings:** user ID, music preferences, saved playlists, liked songs, premium, no-prefix and vote status.
+- **Player state:** voice and text channel IDs and the current queue, including who requested each track.
+- **Moderation:** IDs of blacklisted users.
 
-There are no restrictions for Users in terms of being Consumers or Business Users; Users must be older than 13; Minors may only use this Website under parental or adult supervision;
+## Logs
+We send operational logs to private Discord channels. These can include:
+
+- usernames, user IDs, server and channel names and IDs, and the command used;
+- playback activity, such as the track and who requested it;
+- when ZeuS joins or leaves a server: server name, ID, owner, member count and an invite link if available.
+
+## Message content
+If the message content permission is approved and a server admin enables the scam link filter, ZeuS checks messages for known scam domains. Matching messages are deleted. Message text is checked in memory and is not stored or logged by the filter.
+
+Song names and links you submit are used to find and play music.
+
+## Third parties
+Song searches and links are processed by our audio server and music or lyrics services. ZeuS also works with Discord and Top.gg (vote checks). We do not sell data, use it for advertising, or use it to train AI models. ZeuS does not record voice.
+
+## Retention and deletion
+Data is kept while needed to provide the features above. You can remove saved playlists and settings using bot commands where available, or ask us to delete your data through our support server.
+
+## Contact
+Support server: https://discord.gg/HdmyJp8Asa
